@@ -1,6 +1,6 @@
 import 'package:checkapp/login/loginview.controller.dart';
 import 'package:checkapp/login/widgets/emailfield.widget.dart';
-// import 'package:checkapp/login/widgets/google_button.dart';
+import 'package:checkapp/login/widgets/google_button.dart';
 import 'package:checkapp/login/widgets/login_button.widget.dart';
 import 'package:checkapp/login/widgets/password.widget.dart';
 import 'package:flutter/material.dart';
@@ -25,7 +25,7 @@ class Loginview extends GetView<Loginviewcontroller> {
               const SizedBox(height: 16),
               LoginButton(),
               const SizedBox(height: 16),
-              // GoogleButton(),
+              const GoogleButton(),
             ],
           ),
         ),
