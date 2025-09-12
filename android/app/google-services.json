@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "865096787973",
+    "project_id": "checkapp-effbe",
+    "storage_bucket": "checkapp-effbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865096787973:android:36a2fbf8c5a090dd08946c",
+        "android_client_info": {
+          "package_name": "com.example.checkapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865096787973-ltd3l4ugc6ksa14e9e3scm6q2bdsl6d3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy6NV43yXotODIRU4DRwtIEcglRkO9_I4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865096787973-ltd3l4ugc6ksa14e9e3scm6q2bdsl6d3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
