@@ -8,11 +8,9 @@
 **CheckApp** é um aplicativo Flutter para gerenciamento de tarefas (**to-do list**) com login via **Email/Senha** e **Google**, integração com **Supabase** e **Firebase**, e interface reativa com **GetX**.
 
 ---
-
 ## 🎬 Demonstração
 
-![Demo GIF](https://media.giphy.com/media/your-demo-gif-link/giphy.gif)  
-*GIF mostrando login e gerenciamento de tarefas.*
+[🎥 Assista à demonstração no Google Drive](https://drive.google.com/file/d/1p2V6fmpESbETnr3SmDZ1T_cm-tfHoglx/view?usp=sharing&t=17)
 
 ---
 
