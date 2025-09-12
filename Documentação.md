@@ -10,7 +10,7 @@
 ---
 ## 🎬 Demonstração
 
-[🎥 Assista à demonstração no Google Drive](https://drive.google.com/file/d/1p2V6fmpESbETnr3SmDZ1T_cm-tfHoglx/view?usp=sharing&t=17)
+[▶️ Assista à demonstração no YouTube](https://www.youtube.com/shorts/b1kkvf1K51g)
 
 ---
 
