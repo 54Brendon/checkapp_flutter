@@ -12,6 +12,7 @@
 
 [![Assista à demonstração](https://img.youtube.com/vi/b1kkvf1K51g/0.jpg)](https://www.youtube.com/shorts/b1kkvf1K51g)
 
+
 ## 🚀 Tecnologias Utilizadas
 
 - **Flutter** – desenvolvimento mobile cross-platform  
